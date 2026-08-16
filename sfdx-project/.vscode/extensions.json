@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "salesforce.salesforcedx-vscode",
+    "dsernst.vscode-salesforce",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint"
+  ]
+}

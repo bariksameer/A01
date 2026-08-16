@@ -1,0 +1,6 @@
+{
+  "files.watcherExclude": {
+    "**/.sfdx/**": true,
+    "**/.sf/**": true
+  }
+}
